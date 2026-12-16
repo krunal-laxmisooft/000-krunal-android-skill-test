@@ -7,7 +7,7 @@ Give your agent the raw URL to `SKILL.md`, then send:
 
 ```text
 Read and follow the skill at:
-https://raw.githubusercontent.com/YOUR_USERNAME/000-krunal-android-skill-test/main/SKILL.md
+https://raw.githubusercontent.com/krunal-laxmisooft/000-krunal-android-skill-test/main/SKILL.md
 
 APP_NAME: Quick Notes
 PACKAGE_ID: com.example.quicknotes
